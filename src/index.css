@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-forest: #0D1B14;
+    --color-forest-2: #142A1F;
+    --color-ivory: #F3EFE4;
+    --color-brass: #B8923D;
+    --color-brass-bright: #D4AF5E;
+    --color-burgundy: #6B1E2B;
+    --color-moss: #5B6B4F;
+    --color-charcoal: #1C1C1A;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #0D1B14;
+    color: #F3EFE4;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+
+  .font-mono-ledger {
+    font-family: 'IBM Plex Mono', monospace;
+  }
+}
+
+/* Custom ticket-stub and ledger aesthetics */
+.ticket-stub {
+  position: relative;
+  border: 1px solid rgba(184, 146, 61, 0.3);
+  background: radial-gradient(circle at 0% 50%, transparent 10px, #142A1F 11px) left,
+              radial-gradient(circle at 100% 50%, transparent 10px, #142A1F 11px) right;
+  background-size: 51% 100%;
+  background-repeat: no-repeat;
+}
+
+.ticket-divider {
+  position: relative;
+  border-top: 2px dashed rgba(184, 146, 61, 0.35);
+}
+
+.ticket-divider::before, .ticket-divider::after {
+  content: '';
+  position: absolute;
+  top: -9px;
+  width: 16px;
+  height: 16px;
+  background-color: #0D1B14;
+  border-radius: 50%;
+  border: 1px solid rgba(184, 146, 61, 0.3);
+}
+
+.ticket-divider::before {
+  left: -24px;
+}
+
+.ticket-divider::after {
+  right: -24px;
+}
+
+/* Status stamp animation and styling */
+.status-stamp {
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border: 2px solid currentColor;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  transform: rotate(-3deg);
+  display: inline-block;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0D1B14;
+}
+::-webkit-scrollbar-thumb {
+  background: #142A1F;
+  border: 1px solid rgba(184, 146, 61, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8923D;
+}
+

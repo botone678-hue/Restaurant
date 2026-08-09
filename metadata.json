@@ -1,0 +1,6 @@
+{
+  "name": "Supreme Restaurant & Accommodation",
+  "description": "Full-stack restaurant and accommodation booking website with M-Pesa Till/Paybill verification, ticket-stub design motif, and admin dashboard for Annex, Eldoret, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
